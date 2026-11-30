@@ -3,7 +3,7 @@
     "version": "4.8.2",
     "source": "api.star-citizen.wiki/api/vehicles — campo real quantum.quantum_fuel_capacity (SCU), confirmado en vivo",
     "note": "SCU y qFuel desde la API en vivo. qFuel en las mismas unidades (SCU) que fuel_consumption_scu_per_gm de drives.json — combinan directo sin factor de escala.",
-    "generated": "2026-11-23T17:13:33.450Z",
+    "generated": "2026-11-30T18:12:21.309Z",
     "total": 144
   },
   "ships": [
